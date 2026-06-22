@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Local data and generated artifacts
+data/
+models/
+checkpoints/
+Depth-Anything-V2/
+depth_maps_npy/
+*.tfcache/
+*.tfcache*
+*.keras
+*.h5
+*.pth
+
+# Notebook runtime files
+.ipynb_checkpoints/
+
+# OS/editor files
+.DS_Store
+.vscode/
+.idea/
